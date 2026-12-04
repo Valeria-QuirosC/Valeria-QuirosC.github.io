@@ -13,3 +13,6 @@
 .hallazgo p { margin:0; font-size:.95em }
 .nota { border:solid 2px #efefef; border-radius:.35em; padding:1em 1.2em; font-size:.95em }
 .pie-navegacion { display:flex; justify-content:space-between; flex-wrap:wrap; gap:1em }
+.proyecto-item h3 { font-size:1.6em; margin:.1em 0 .6em 0 }
+.galeria .work-item h3 { font-size:1.3em; margin:0 0 .6em 0 }
+.proyecto-item, .galeria .work-item { margin-bottom:2.5em }

@@ -1,118 +1,121 @@
-<!DOCTYPE html>
+<!DOCTYPE HTML>
+<!--
+	Strata by HTML5 UP
+	html5up.net | @ajlkn
+	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
+-->
 <html lang="es">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Proyecto 1 · Storytelling con Power BI | Valeria Quirós</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css">
-</head>
-<body>
+	<head>
+		<title>Proyecto 1 · Storytelling con Power BI | Valeria Quirós</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<link rel="stylesheet" href="assets/css/main.css" />
+		<link rel="stylesheet" href="assets/css/valeria.css" />
+	</head>
+	<body class="is-preload">
 
-  <nav class="nav">
-    <div class="contenedor">
-      <a class="marca" href="index.html">
-        <svg class="hoja" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 19C5 10 11 4 20 4c0 9-6 15-15 15Z" fill="#8fae8b"/><path d="M5 19 14 10" stroke="#1f4d3a" stroke-width="1.8" stroke-linecap="round"/></svg>
-        Valeria Quirós
-      </a>
-      <ul>
-        <li><a href="index.html#sobre-mi">Sobre mí</a></li>
-        <li><a class="activo" href="index.html#proyectos">Proyectos</a></li>
-      </ul>
-    </div>
-  </nav>
+		<!-- Header -->
+			<header id="header">
+				<div class="inner">
+					<a href="index.html" class="image avatar"><img src="images/avatar.jpg" alt="Valeria Quirós Cordero" /></a>
+					<h1><strong>Valeria Quirós Cordero</strong><br />
+					Estudiante de la Licenciatura en Bioeconomía Aplicada a la Economía y Agronegocios.<br />
+					Universidad de Costa Rica.</h1>
+				</div>
+			</header>
 
-  <header class="cabecera-proyecto">
-    <div class="contenedor">
-      <a class="volver" href="index.html#proyectos">← Volver a proyectos</a>
-      <span class="etiqueta" style="display:block;width:max-content;margin-top:1rem">Proyecto 1</span>
-      <h1>Storytelling con Power BI</h1>
-      <p>Perfilamiento, diagnóstico y limpieza de un conjunto de ventas al detalle, y un dashboard que guía al lector de lo general a lo particular, con títulos que expresan el hallazgo.</p>
-      <div class="ficha">
-        <div><span>Herramientas</span><strong>Power BI · Power Query</strong></div>
-        <div><span>Datos</span><strong>9 985 filas · 2021–2024</strong></div>
-        <div><span>Curso</span><strong>AE-0163 · Caso 1</strong></div>
-      </div>
-    </div>
-  </header>
+		<!-- Main -->
+			<div id="main">
 
-  <main class="contenedor contenido-proyecto">
-    <nav class="indice">
-      <h4>En esta página</h4>
-      <a href="#pregunta">Pregunta</a>
-      <a href="#limpieza">Limpieza de datos</a>
-      <a href="#dashboard">Dashboard</a>
-      <a href="#hallazgos">Hallazgos</a>
-      <a href="#recomendaciones">Recomendaciones</a>
-    </nav>
+					<section>
+						<header class="major">
+							<span class="etiqueta">Proyecto 1 · Power BI · Power Query</span>
+							<h2>Storytelling con Power BI</h2>
+						</header>
+						<p>Perfilamiento, diagnóstico y limpieza de un conjunto de ventas al detalle, y un dashboard que guía al lector de lo general a lo particular, con títulos que expresan el hallazgo.</p>
+						<h4>La pregunta</h4>
+						<p>¿Qué categorías y subcategorías de producto generan más ventas y cuáles más ganancia, y cómo se relaciona esto con el segmento de cliente, la ubicación y el modo de envío?</p>
+						<div class="kpis"><div class="kpi"><strong>USD 2,29 M</strong><span>Ventas totales</span></div><div class="kpi"><strong>USD 286 k</strong><span>Ganancia total</span></div><div class="kpi"><strong>12,5 %</strong><span>Margen global</span></div><div class="kpi"><strong>5 006</strong><span>Órdenes únicas</span></div></div>
+						<ul class="actions">
+							<li><a href="docs/informe-proyecto1.pdf" class="button primary icon solid fa-download">Descargar informe (PDF)</a></li>
+						</ul>
+					</section>
 
-    <article class="articulo">
-      <h2 id="pregunta">La pregunta</h2>
-      <p>¿Qué categorías y subcategorías de producto generan más ventas y cuáles más ganancia, y cómo se relaciona esto con el segmento de cliente, la ubicación y el modo de envío?</p>
-      <div class="kpis">
-        <div class="kpi"><strong>USD 2,29 M</strong><span>Ventas totales</span></div>
-        <div class="kpi"><strong>USD 286 k</strong><span>Ganancia total</span></div>
-        <div class="kpi"><strong>12,5 %</strong><span>Margen global</span></div>
-        <div class="kpi"><strong>5 006</strong><span>Órdenes únicas</span></div>
-      </div>
+					<section>
+						<h2>Limpieza de datos</h2>
+						<p>Los datos venían de dos archivos de Excel combinados desde una carpeta en Power Query (10 084 filas y 21 columnas). Antes de visualizar, revisé su calidad y justifiqué cada decisión:</p>
+						<ol>
+							<li><strong>Duplicados:</strong> eliminé 89 filas repetidas que aparecían al unir los dos archivos.</li>
+							<li><strong>Datos faltantes:</strong> quité 8 filas con ventas, cantidad, descuento y ganancia vacíos, porque no se podían reconstruir.</li>
+							<li><strong>Fechas inválidas:</strong> excluí 2 registros donde la fecha de envío era anterior a la del pedido.</li>
+							<li><strong>Formatos:</strong> devolví el cero inicial a 450 códigos postales y estandaricé los modos de envío.</li>
+							<li><strong>Columnas sin valor:</strong> eliminé <em>Country</em> (siempre igual) y <em>Row ID</em> (dejó de ser único).</li>
+						</ol>
+						<p class="nota">Los valores atípicos no se eliminaron: son ventas grandes y descuentos reales del negocio, así que se manejaron con sumas y promedios por categoría.</p>
+					</section>
 
-      <h2 id="limpieza">Limpieza de datos</h2>
-      <p>Los datos venían de dos archivos de Excel combinados desde una carpeta en Power Query (10 084 filas y 21 columnas). Antes de visualizar, revisé su calidad y justifiqué cada decisión:</p>
-      <ol class="pasos">
-        <li><strong>Duplicados:</strong> eliminé 89 filas repetidas que aparecían al unir los dos archivos.</li>
-        <li><strong>Datos faltantes:</strong> quité 8 filas con ventas, cantidad, descuento y ganancia vacíos, porque no se podían reconstruir.</li>
-        <li><strong>Fechas inválidas:</strong> excluí 2 registros donde la fecha de envío era anterior a la del pedido.</li>
-        <li><strong>Formatos:</strong> devolví el cero inicial a 450 códigos postales y estandaricé los modos de envío.</li>
-        <li><strong>Columnas sin valor:</strong> eliminé <em>Country</em> (siempre igual) y <em>Row ID</em> (dejó de ser único).</li>
-      </ol>
-      <div class="nota">Los valores atípicos no se eliminaron: son ventas grandes y descuentos reales del negocio, así que se manejaron con sumas y promedios por categoría.</div>
+					<section id="two" class="galeria">
+						<h2>Dashboard</h2>
+						<p>Haz clic en una imagen para verla en grande.</p>
+						<div class="row">
+							<article class="col-12 work-item">
+								<a href="images/dashboards/p1-1.png" class="image fit thumb"><img src="images/dashboards/p1-1.png" alt="Resumen y evolución" /></a>
+								<h3>Resumen y evolución</h3>
+								<p>Ventas y ganancia totales, y su comportamiento por año.</p>
+							</article>
+							<article class="col-12 work-item">
+								<a href="images/dashboards/p1-2.png" class="image fit thumb"><img src="images/dashboards/p1-2.png" alt="Estacionalidad y segmentos" /></a>
+								<h3>Estacionalidad y segmentos</h3>
+								<p>El cuarto trimestre concentra el 38 % de las ventas; Home Office es el segmento más pequeño pero el más rentable.</p>
+							</article>
+							<article class="col-12 work-item">
+								<a href="images/dashboards/p1-3.png" class="image fit thumb"><img src="images/dashboards/p1-3.png" alt="Categorías y ciudades" /></a>
+								<h3>Categorías y ciudades</h3>
+								<p>Mobiliario vende casi igual que las otras categorías, pero Mesas y Estantes pierden dinero; 5 de 529 ciudades concentran el 34 % de las ventas.</p>
+							</article>
+						</div>
+					</section>
 
-      <h2 id="dashboard">Dashboard</h2>
-      <figure class="dashboard">
-        <img src="img/p1-1.png" alt="Página de resumen y evolución de ventas">
-        <figcaption><strong>Resumen y evolución.</strong> Ventas y ganancia totales, y su comportamiento por año.</figcaption>
-      </figure>
-      <figure class="dashboard">
-        <img src="img/p1-2.png" alt="Página de estacionalidad y segmentos">
-        <figcaption><strong>Estacionalidad y segmentos.</strong> El cuarto trimestre concentra el 38 % de las ventas; Home Office es el segmento más pequeño pero el más rentable.</figcaption>
-      </figure>
-      <figure class="dashboard">
-        <img src="img/p1-3.png" alt="Página de categorías y ciudades">
-        <figcaption><strong>Categorías y ciudades.</strong> Mobiliario vende casi igual que las otras categorías, pero Mesas y Estantes pierden dinero; 5 de 529 ciudades concentran el 34 % de las ventas.</figcaption>
-      </figure>
+					<section>
+						<h2>Hallazgos</h2>
+						<div class="hallazgo"><h4>Tecnología y Suministros de Oficina son las más rentables</h4><p>Ambas logran cerca de 17 % de margen. Mobiliario vende parecido (~USD 741 000) pero deja apenas 2 %.</p></div><div class="hallazgo"><h4>Mesas, Estantes y Suministros pierden dinero</h4><p>Mesas es la mayor pérdida (−USD 17 725) y explica por qué Mobiliario casi no gana.</p></div><div class="hallazgo"><h4>Copiadoras, Teléfonos y Accesorios aportan más ganancia</h4><p>Lideran en ganancia aunque no son las de mayor volumen de ventas.</p></div><div class="hallazgo"><h4>Las ventas se concentran en pocas ciudades</h4><p>Las 5 principales de 529 explican el 33,7 % de las ventas, encabezadas por Nueva York y Los Ángeles.</p></div><div class="hallazgo"><h4>Consumidor vende más, Home Office gana más</h4><p>Consumidor genera la mitad de las ventas, pero Home Office tiene el mejor margen (14 %).</p></div>
+						<h3>Recomendaciones</h3>
+						<ul>
+							<li>Revisar los descuentos de Mesas, Estantes y Suministros, que probablemente causan sus pérdidas.</li>
+							<li>Diseñar estrategias de fidelización para las ciudades y el segmento que concentran las ventas.</li>
+							<li>Revisar duplicados antes de agregar archivos nuevos a la carpeta de origen.</li>
+							<li>Capturar el código postal como texto desde el origen.</li>
+						</ul>
+					</section>
 
-      <h2 id="hallazgos">Hallazgos</h2>
-      <div class="hallazgos">
-        <div class="hallazgo"><h3>Tecnología y Suministros de Oficina son las más rentables</h3><p>Ambas logran cerca de 17 % de margen. Mobiliario vende parecido (~USD 741 000) pero deja apenas 2 %.</p></div>
-        <div class="hallazgo"><h3>Mesas, Estantes y Suministros pierden dinero</h3><p>Mesas es la mayor pérdida (−USD 17 725) y explica por qué Mobiliario casi no gana.</p></div>
-        <div class="hallazgo"><h3>Copiadoras, Teléfonos y Accesorios aportan más ganancia</h3><p>Lideran en ganancia aunque no son las de mayor volumen de ventas.</p></div>
-        <div class="hallazgo"><h3>Las ventas se concentran en pocas ciudades</h3><p>Las 5 principales de 529 explican el 33,7 % de las ventas, encabezadas por Nueva York y Los Ángeles.</p></div>
-        <div class="hallazgo"><h3>Consumidor vende más, Home Office gana más</h3><p>Consumidor genera la mitad de las ventas, pero Home Office tiene el mejor margen (14 %).</p></div>
-      </div>
+					<section>
+						<div class="pie-navegacion">
+							<a href="index.html#proyectos" class="button">← Todos los proyectos</a>
+							<a href="proyecto2.html" class="button primary">Proyecto 2 →</a>
+						</div>
+					</section>
 
-      <h2 id="recomendaciones">Recomendaciones</h2>
-      <ul>
-        <li>Revisar los descuentos de Mesas, Estantes y Suministros, que probablemente causan sus pérdidas.</li>
-        <li>Diseñar estrategias de fidelización para las ciudades y el segmento que concentran las ventas.</li>
-        <li>Revisar duplicados antes de agregar archivos nuevos a la carpeta de origen.</li>
-        <li>Capturar el código postal como texto desde el origen.</li>
-      </ul>
+			</div>
 
-      <div class="navegacion-proyectos">
-        <a class="boton secundario" href="index.html#proyectos">← Todos los proyectos</a>
-        <a class="boton primario" href="proyecto2.html">Proyecto 2 →</a>
-      </div>
-    </article>
-  </main>
+		<!-- Footer -->
+			<footer id="footer">
+				<div class="inner">
+					<ul class="icons">
+						<li><a href="https://github.com/Valeria-QuirosC" class="icon brands fa-github"><span class="label">GitHub</span></a></li>
+					</ul>
+					<ul class="copyright">
+						<li>&copy; 2026 Valeria Quirós Cordero</li><li>Diseño: <a href="http://html5up.net">HTML5 UP</a></li>
+					</ul>
+				</div>
+			</footer>
 
-  <footer>
-    <div class="contenedor">
-      <span>© 2026 Valeria Quirós Cordero</span>
-      <span>Universidad de Costa Rica · AE-0163 Gestión y Visualización de Datos</span>
-    </div>
-  </footer>
+		<!-- Scripts -->
+			<script src="assets/js/jquery.min.js"></script>
+			<script src="assets/js/jquery.poptrox.min.js"></script>
+			<script src="assets/js/browser.min.js"></script>
+			<script src="assets/js/breakpoints.min.js"></script>
+			<script src="assets/js/util.js"></script>
+			<script src="assets/js/main.js"></script>
 
-</body>
+	</body>
 </html>

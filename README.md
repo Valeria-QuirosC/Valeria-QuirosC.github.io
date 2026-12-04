@@ -9,3 +9,5 @@ Sitio: https://valeria-quirosc.github.io
 | Proyecto 1 · Storytelling con Power BI | Power BI, Power Query |
 | Proyecto 2 · Modelado de datos en Power BI | SQL Server, Power BI, DAX |
 | Proyecto 3 · Power BI + Python | Power BI, Python |
+
+Diseño basado en la plantilla Strata de [HTML5 UP](https://html5up.net) (licencia CCA 3.0).

@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Proyecto 3 · Power BI + Python | Valeria Quirós</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <nav class="nav">
+    <div class="contenedor">
+      <a class="marca" href="index.html">
+        <svg class="hoja" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 19C5 10 11 4 20 4c0 9-6 15-15 15Z" fill="#8fae8b"/><path d="M5 19 14 10" stroke="#1f4d3a" stroke-width="1.8" stroke-linecap="round"/></svg>
+        Valeria Quirós
+      </a>
+      <ul>
+        <li><a href="index.html#sobre-mi">Sobre mí</a></li>
+        <li><a class="activo" href="index.html#proyectos">Proyectos</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header class="cabecera-proyecto">
+    <div class="contenedor">
+      <a class="volver" href="index.html#proyectos">← Volver a proyectos</a>
+      <span class="etiqueta" style="display:block;width:max-content;margin-top:1rem">Proyecto 3</span>
+      <h1>Power BI + Python</h1>
+      <p>Un dashboard que combina visuales de Power BI con visuales de Python para responder tres preguntas sobre beneficio, satisfacción del cliente y tendencia de ventas con pruebas estadísticas y un pronóstico.</p>
+      <div class="ficha">
+        <div><span>Herramientas</span><strong>Power BI · Python (pandas, seaborn, scipy)</strong></div>
+        <div><span>Datos</span><strong>Órdenes 2019–2020</strong></div>
+        <div><span>Curso</span><strong>AE-0163 · Caso 3</strong></div>
+      </div>
+    </div>
+  </header>
+
+  <main class="contenedor contenido-proyecto">
+    <nav class="indice">
+      <h4>En esta página</h4>
+      <a href="#resumen">Resumen</a>
+      <a href="#p1">P1 · Beneficio</a>
+      <a href="#p2">P2 · Satisfacción</a>
+      <a href="#p3">P3 · Tendencia</a>
+      <a href="#conclusiones">Conclusiones</a>
+    </nav>
+
+    <article class="articulo">
+      <h2 id="resumen">Resumen</h2>
+      <p>Power BI se encarga de los indicadores y filtros, y los visuales de Python agregan lo que Power BI no hace solo: matrices de correlación, pruebas de hipótesis y modelos de pronóstico.</p>
+      <div class="kpis">
+        <div class="kpi"><strong>1,34 M</strong><span>Ventas totales</span></div>
+        <div class="kpi"><strong>175,2 mil</strong><span>Beneficio total</span></div>
+        <div class="kpi"><strong>13,05 %</strong><span>Margen</span></div>
+        <div class="kpi"><strong>+20,4 %</strong><span>Crecimiento interanual</span></div>
+      </div>
+      <figure class="dashboard">
+        <img src="img/p3-1.png" alt="Página de resumen del Proyecto 3">
+        <figcaption><strong>Resumen.</strong> Indicadores principales y ventas y beneficio por categoría.</figcaption>
+      </figure>
+
+      <h2 id="p1">P1 · ¿Qué variables se relacionan más con el beneficio?</h2>
+      <p>Las ventas (r = 0,59) y el precio unitario (r = 0,53) son las variables más relacionadas con el beneficio. La cantidad tiene una relación débil, y los días de envío, las devoluciones, la región y el segmento casi no influyen. Furniture vende $414 mil pero con apenas 2,4 % de margen.</p>
+      <figure class="dashboard">
+        <img src="img/p3-2.png" alt="Página de beneficio con matriz de correlación">
+        <figcaption><strong>Beneficio.</strong> Matriz de correlación (Python) y beneficio por subcategoría: Tables pierde $11 mil.</figcaption>
+      </figure>
+
+      <h2 id="p2">P2 · ¿Hay diferencias en la satisfacción según región o categoría?</h2>
+      <p>Como el dataset no tiene una medida directa de satisfacción, usé las devoluciones y los días de envío como indicadores. Por región sí hay una diferencia significativa: el Oeste devuelve el 12,7 % de sus pedidos frente a 2,8–3,1 % en las demás (χ² = 109,5; p &lt; 0,001). Por categoría no hay diferencia (p = 0,93), y los días de envío son iguales en todas las regiones (Kruskal-Wallis, p = 0,69).</p>
+      <figure class="dashboard">
+        <img src="img/p3-3.png" alt="Página de satisfacción por región">
+        <figcaption><strong>Satisfacción.</strong> El Oeste devuelve 4 veces más que las demás regiones.</figcaption>
+      </figure>
+
+      <h2 id="p3">P3 · ¿Cómo se comportan las ventas en el tiempo?</h2>
+      <p>Las ventas pasaron de $609 mil en 2019 a $733 mil en 2020 (+20,4 %), con picos en marzo, septiembre, noviembre y diciembre, y caídas en enero y febrero. Un modelo Holt-Winters pronostica unos $314 mil para enero–junio de 2021, un 22 % más que el mismo período de 2020.</p>
+      <figure class="dashboard">
+        <img src="img/p3-4.png" alt="Página de tendencia y pronóstico">
+        <figcaption><strong>Tendencia.</strong> Ventas mensuales, descomposición estacional y pronóstico (Python).</figcaption>
+      </figure>
+      <div class="nota">Con solo 24 meses de historia, el intervalo de confianza del pronóstico es amplio y debe tomarse como orientativo.</div>
+
+      <h2 id="conclusiones">Conclusiones y recomendaciones</h2>
+      <div class="hallazgos">
+        <div class="hallazgo"><h3>El beneficio depende de las ventas y el precio</h3><p>Furniture vende mucho pero casi no gana; Tables, Supplies y Bookcases generan pérdidas.</p></div>
+        <div class="hallazgo"><h3>El Oeste devuelve 4 veces más</h3><p>La diferencia es significativa y no se explica por la categoría ni por los tiempos de envío.</p></div>
+        <div class="hallazgo"><h3>Ventas en crecimiento con estacionalidad marcada</h3><p>Crecieron 20,4 % en 2020, con picos de septiembre a diciembre.</p></div>
+      </div>
+      <ul>
+        <li>Revisar precios y costos de Tables y Bookcases.</li>
+        <li>Investigar las causas de las devoluciones en el Oeste (productos, atención y política de devoluciones).</li>
+        <li>Planificar inventario y promociones para el pico de septiembre–diciembre y el valle de enero–febrero.</li>
+      </ul>
+
+      <div class="navegacion-proyectos">
+        <a class="boton secundario" href="proyecto2.html">← Proyecto 2</a>
+        <a class="boton primario" href="index.html#proyectos">Todos los proyectos →</a>
+      </div>
+    </article>
+  </main>
+
+  <footer>
+    <div class="contenedor">
+      <span>© 2026 Valeria Quirós Cordero</span>
+      <span>Universidad de Costa Rica · AE-0163 Gestión y Visualización de Datos</span>
+    </div>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Valeria Quirós Cordero | Portafolio de datos</title>
+  <meta name="description" content="Portafolio de análisis y visualización de datos de Valeria Quirós Cordero, estudiante de Bioeconomía en la Universidad de Costa Rica.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <nav class="nav">
+    <div class="contenedor">
+      <a class="marca" href="index.html">
+        <svg class="hoja" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 19C5 10 11 4 20 4c0 9-6 15-15 15Z" fill="#8fae8b"/><path d="M5 19 14 10" stroke="#1f4d3a" stroke-width="1.8" stroke-linecap="round"/></svg>
+        Valeria Quirós
+      </a>
+      <ul>
+        <li><a href="#sobre-mi">Sobre mí</a></li>
+        <li><a href="#proyectos">Proyectos</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header class="portada">
+    <div class="contenedor">
+      <div>
+        <span class="etiqueta">Portafolio · Gestión y Visualización de Datos</span>
+        <h1>Hola, soy Valeria.<br>Convierto <span>datos</span> en decisiones.</h1>
+        <p class="intro">Estudiante de Bioeconomía en la Universidad de Costa Rica. Aquí reúno tres proyectos donde limpio, modelo y visualizo información para responder preguntas de negocio.</p>
+        <div class="botones">
+          <a class="boton primario" href="#proyectos">Ver proyectos</a>
+          <a class="boton secundario" href="#sobre-mi">Conocerme</a>
+        </div>
+      </div>
+      <aside class="tarjeta-perfil">
+        <div class="iniciales">VQ</div>
+        <h3>Valeria Quirós Cordero</h3>
+        <p class="rol">Licenciatura en Bioeconomía Aplicada a la Economía y Agronegocios</p>
+        <div class="dato"><span>Universidad</span><strong>Universidad de Costa Rica</strong></div>
+        <div class="dato"><span>Curso</span><strong>AE-0163</strong></div>
+        <div class="dato"><span>Proyectos</span><strong>3</strong></div>
+        <div class="dato"><span>Herramientas</span><strong>Power BI · SQL · Python</strong></div>
+      </aside>
+    </div>
+  </header>
+
+  <section class="bloque alterno" id="sobre-mi">
+    <div class="contenedor">
+      <div class="titulo-seccion">
+        <h2>Sobre mí</h2>
+        <div class="linea"></div>
+      </div>
+      <div class="sobre-mi">
+        <div>
+          <p>Soy Valeria Quirós Cordero, estudiante de la Licenciatura en Bioeconomía Aplicada a la Economía y Agronegocios de la Universidad de Costa Rica.</p>
+          <p>En este portafolio muestro tres proyectos del curso Gestión y Visualización de Datos, donde limpio, modelo y visualizo información con Power BI, SQL y Python.</p>
+        </div>
+        <div>
+          <p class="subtitulo-chips">Herramientas</p>
+          <div class="chips">
+            <span class="chip">Power BI</span>
+            <span class="chip">Power Query</span>
+            <span class="chip">DAX</span>
+            <span class="chip">SQL Server</span>
+            <span class="chip">Python</span>
+            <span class="chip">Excel</span>
+          </div>
+          <p class="subtitulo-chips">Habilidades</p>
+          <div class="chips">
+            <span class="chip tierra">Limpieza de datos</span>
+            <span class="chip tierra">Modelado dimensional</span>
+            <span class="chip tierra">Storytelling con datos</span>
+            <span class="chip tierra">Estadística</span>
+            <span class="chip tierra">Pronósticos</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="bloque" id="proyectos">
+    <div class="contenedor">
+      <div class="titulo-seccion">
+        <h2>Proyectos</h2>
+        <p>Cada proyecto muestra una herramienta o técnica distinta, de la limpieza de datos al análisis estadístico.</p>
+        <div class="linea"></div>
+      </div>
+      <div class="proyectos">
+        <a class="proyecto" href="proyecto1.html">
+          <div class="imagen"><img src="img/p1-1.png" alt="Dashboard del Proyecto 1: ventas y ganancia"></div>
+          <div class="cuerpo">
+            <span class="numero">Proyecto 1</span>
+            <h3>Storytelling con Power BI</h3>
+            <p>Limpieza y perfilamiento de datos de ventas, y un dashboard donde cada título cuenta el hallazgo.</p>
+            <span class="ver">Ver proyecto →</span>
+          </div>
+        </a>
+        <a class="proyecto" href="proyecto2.html">
+          <div class="imagen"><img src="img/p2-1.png" alt="Dashboard del Proyecto 2: ventas y margen de Contoso"></div>
+          <div class="cuerpo">
+            <span class="numero">Proyecto 2</span>
+            <h3>Modelado de datos en Power BI</h3>
+            <p>Modelo de constelación de hechos sobre ContosoRetailDW, con consultas en SQL Server y medidas DAX.</p>
+            <span class="ver">Ver proyecto →</span>
+          </div>
+        </a>
+        <a class="proyecto" href="proyecto3.html">
+          <div class="imagen"><img src="img/p3-2.png" alt="Dashboard del Proyecto 3: beneficio y correlaciones"></div>
+          <div class="cuerpo">
+            <span class="numero">Proyecto 3</span>
+            <h3>Power BI + Python</h3>
+            <p>Análisis estadístico con visuales de Python: correlaciones, pruebas de hipótesis y pronóstico de ventas.</p>
+            <span class="ver">Ver proyecto →</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="contenedor">
+      <span>© 2026 Valeria Quirós Cordero</span>
+      <span>Universidad de Costa Rica · AE-0163 Gestión y Visualización de Datos</span>
+    </div>
+  </footer>
+
+</body>
+</html>

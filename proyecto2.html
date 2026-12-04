@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Proyecto 2 · Modelado de datos en Power BI | Valeria Quirós</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <nav class="nav">
+    <div class="contenedor">
+      <a class="marca" href="index.html">
+        <svg class="hoja" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 19C5 10 11 4 20 4c0 9-6 15-15 15Z" fill="#8fae8b"/><path d="M5 19 14 10" stroke="#1f4d3a" stroke-width="1.8" stroke-linecap="round"/></svg>
+        Valeria Quirós
+      </a>
+      <ul>
+        <li><a href="index.html#sobre-mi">Sobre mí</a></li>
+        <li><a class="activo" href="index.html#proyectos">Proyectos</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header class="cabecera-proyecto">
+    <div class="contenedor">
+      <a class="volver" href="index.html#proyectos">← Volver a proyectos</a>
+      <span class="etiqueta" style="display:block;width:max-content;margin-top:1rem">Proyecto 2</span>
+      <h1>Modelado de datos en Power BI</h1>
+      <p>Diseño de un modelo de constelación de hechos sobre la base ContosoRetailDW, validado con SQL Server y llevado a un dashboard interactivo que apoya decisiones comerciales y de inventario.</p>
+      <div class="ficha">
+        <div><span>Herramientas</span><strong>SQL Server · Power BI · DAX</strong></div>
+        <div><span>Datos</span><strong>ContosoRetailDW · 2007–2009</strong></div>
+        <div><span>Curso</span><strong>AE-0163 · Caso 2</strong></div>
+      </div>
+    </div>
+  </header>
+
+  <main class="contenedor contenido-proyecto">
+    <nav class="indice">
+      <h4>En esta página</h4>
+      <a href="#contexto">Contexto</a>
+      <a href="#modelo">El modelo</a>
+      <a href="#dashboard">Dashboard</a>
+      <a href="#hallazgos">Hallazgos</a>
+      <a href="#recomendaciones">Recomendaciones</a>
+    </nav>
+
+    <article class="articulo">
+      <h2 id="contexto">Contexto</h2>
+      <p>Contoso es una empresa minorista ficticia de Microsoft que vende electrónica por dos canales: tiendas físicas y tienda en línea. Para comparar ambos canales y relacionar lo vendido con el inventario, un solo modelo estrella no basta: se necesitan varias tablas de hechos que compartan dimensiones.</p>
+      <div class="kpis">
+        <div class="kpi"><strong>3</strong><span>Tablas de hechos</span></div>
+        <div class="kpi"><strong>8</strong><span>Dimensiones</span></div>
+        <div class="kpi"><strong>~55 %</strong><span>Margen bruto estable</span></div>
+        <div class="kpi"><strong>23,5 %</strong><span>Ventas en línea (2009)</span></div>
+      </div>
+
+      <h2 id="modelo">El modelo de constelación</h2>
+      <p>Trabajé con tres procesos de negocio: <strong>FactSales</strong> (ventas en tienda), <strong>FactOnlineSales</strong> (ventas en línea) y <strong>FactInventory</strong> (inventario diario). Las dimensiones de fecha, producto, tienda y moneda son <em>conformadas</em>: se comparten entre los procesos para filtrarlos con un mismo criterio.</p>
+      <figure class="dashboard">
+        <img src="img/p2-modelo.png" alt="Diagrama del modelo de constelación de hechos">
+        <figcaption><strong>Diagrama del modelo.</strong> Tres tablas de hechos conectadas por dimensiones compartidas.</figcaption>
+      </figure>
+      <ol class="pasos">
+        <li><strong>Exploración en SQL Server:</strong> revisé tablas, granularidad y cantidad de filas de cada proceso.</li>
+        <li><strong>Diseño:</strong> elegí las tablas de hechos y dimensiones con una matriz de bus.</li>
+        <li><strong>Implementación:</strong> importé el modelo a Power BI y definí relaciones y cardinalidades.</li>
+        <li><strong>Medidas DAX:</strong> ventas, margen, participación por canal, crecimiento interanual y rotación de inventario.</li>
+        <li><strong>Validación:</strong> comparé las cifras del dashboard con consultas en SQL Server.</li>
+      </ol>
+
+      <h2 id="dashboard">Dashboard</h2>
+      <figure class="dashboard">
+        <img src="img/p2-1.png" alt="Página de resumen">
+        <figcaption><strong>Resumen.</strong> Las ventas caen cada año, pero el margen se mantiene cerca del 55 %.</figcaption>
+      </figure>
+      <figure class="dashboard">
+        <img src="img/p2-2.png" alt="Página de canales">
+        <figcaption><strong>Canales.</strong> El canal en línea gana peso en 2009 mientras las tiendas físicas caen.</figcaption>
+      </figure>
+      <figure class="dashboard">
+        <img src="img/p2-3.png" alt="Página de productos">
+        <figcaption><strong>Productos.</strong> Cámaras combina alto volumen y alto margen; TV y vídeo deja el margen más bajo.</figcaption>
+      </figure>
+      <figure class="dashboard">
+        <img src="img/p2-4.png" alt="Página de tiendas">
+        <figcaption><strong>Tiendas.</strong> Catálogo y distribuidores lideran; las tiendas físicas venden de forma pareja.</figcaption>
+      </figure>
+      <figure class="dashboard">
+        <img src="img/p2-5.png" alt="Página de inventario">
+        <figcaption><strong>Inventario.</strong> Equipos portátiles acumula el mayor inventario con la menor rotación.</figcaption>
+      </figure>
+
+      <h2 id="hallazgos">Hallazgos</h2>
+      <div class="hallazgos">
+        <div class="hallazgo"><h3>Las ventas bajan, el margen no</h3><p>Pasaron de $3 368,6 M en 2007 a $2 568,4 M en 2009, pero el margen bruto se mantuvo alrededor del 55 %.</p></div>
+        <div class="hallazgo"><h3>El canal en línea fue el único que creció en 2009</h3><p>Subió a 23,5 % de las ventas, mientras el canal físico cayó 12,1 %.</p></div>
+        <div class="hallazgo"><h3>Cámaras es la categoría estrella</h3><p>Combina alto volumen con el mejor margen (~59 %); TV y vídeo tiene el más bajo (49,6 %).</p></div>
+        <div class="hallazgo"><h3>Inventario inmovilizado en equipos portátiles</h3><p>Es la subcategoría con mayor valor en inventario (~$8,0 M) y la rotación más baja.</p></div>
+        <div class="hallazgo"><h3>Los descuentos cuestan margen</h3><p>El 55,8 % de las ventas tuvo descuento y dejó 3,1 puntos menos de margen.</p></div>
+      </div>
+
+      <h2 id="recomendaciones">Recomendaciones</h2>
+      <ul>
+        <li>Reforzar el surtido y el mercadeo del canal en línea, revisando su estructura de costos.</li>
+        <li>Revisar precios y descuentos de TV y vídeo, sobre todo en línea.</li>
+        <li>Dar prioridad a Cámaras en promociones y exhibición.</li>
+        <li>Reducir compras y liquidar existencias de equipos portátiles.</li>
+        <li>Mantener solo las promociones que no reduzcan el margen más allá de un límite definido.</li>
+      </ul>
+
+      <div class="navegacion-proyectos">
+        <a class="boton secundario" href="proyecto1.html">← Proyecto 1</a>
+        <a class="boton primario" href="proyecto3.html">Proyecto 3 →</a>
+      </div>
+    </article>
+  </main>
+
+  <footer>
+    <div class="contenedor">
+      <span>© 2026 Valeria Quirós Cordero</span>
+      <span>Universidad de Costa Rica · AE-0163 Gestión y Visualización de Datos</span>
+    </div>
+  </footer>
+
+</body>
+</html>
